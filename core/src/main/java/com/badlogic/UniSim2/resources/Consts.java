@@ -1,0 +1,94 @@
+package com.badlogic.UniSim2.resources;
+
+import com.badlogic.gdx.graphics.Color;
+
+/**
+ * This class is used to manage all the constants in the game. It allows easy
+ * changes to be made to all constants within it.
+ */
+public class Consts {
+
+    /**
+     * Private constructor to prevent instantiation.
+     */
+    private Consts() {
+    }
+
+    /**
+     * Size of each cell in pixels, everything scales to the cell size.
+     */
+    public static final int CELL_SIZE = 20;
+
+    /**
+     * Scales a value according to the size of each grid cell.
+     *
+     * @param value The value to scale.
+     * @return value * {@link #CELL_SIZE}.
+     */
+    private static int scaleToCellSize(int value) {
+        return value * CELL_SIZE;
+    }
+
+    public static final int WORLD_WIDTH = scaleToCellSize(75);
+    public static final int WORLD_HEIGHT = scaleToCellSize(38);
+
+    public static final int START_BUTTON_WIDTH = scaleToCellSize(10);
+    public static final int START_BUTTON_HEIGHT = scaleToCellSize(6);
+    public static final int START_BUTTON_X = WORLD_WIDTH / 2 - START_BUTTON_WIDTH / 2;
+    public static final int START_BUTTON_Y = WORLD_HEIGHT / 2 - START_BUTTON_HEIGHT / 2 - scaleToCellSize(6);
+
+    public static final int NAME_INPUT_WIDTH = scaleToCellSize(15);
+    public static final int NAME_INPUT_HEIGHT = scaleToCellSize(6);
+    public static final int NAME_INPUT_X = WORLD_WIDTH / 2 - NAME_INPUT_WIDTH / 2;
+    public static final int NAME_INPUT_Y = WORLD_HEIGHT / 2 - NAME_INPUT_HEIGHT / 2 - scaleToCellSize(2);
+
+    public static final Color BACKGROUND_COLOR = new Color(Color.BLACK);
+
+    public static final int PATH_SIZE = scaleToCellSize(2);
+
+    public static final Color GRID_COLOR = new Color(0.28f, 0.56f, 0.11f, 1);
+    public static final int GRID_ROWS = WORLD_HEIGHT / CELL_SIZE;
+    public static final int GRID_COLS = WORLD_WIDTH / CELL_SIZE;
+
+    public static final int MENU_BAR_X = scaleToCellSize(0);
+    public static final int MENU_BAR_Y = scaleToCellSize(0);
+    public static final int MENU_BAR_WIDTH = scaleToCellSize(9);
+    public static final int MENU_BAR_HEIGHT = WORLD_HEIGHT;
+
+    public static final int BUILDING_BUTTON_WIDTH = scaleToCellSize(7);
+    public static final int BUILDING_BUTTON_HEIGHT = scaleToCellSize(3);
+    public static final int BUILDING_BUTTON_X_BOUNDARY = scaleToCellSize(1) / 2;
+    public static final int BUILDING_BUTTON_Y_BOUNDARY = WORLD_HEIGHT - scaleToCellSize(12);
+    public static final int BUILDING_BUTTON_GAP = scaleToCellSize(2) + BUILDING_BUTTON_HEIGHT;
+
+    public static final int TIMER_X = scaleToCellSize(4);
+    public static final int TIMER_Y = WORLD_HEIGHT - scaleToCellSize(2);
+    public static final Color TIMER_COLOR = new Color(Color.BLACK);
+    public static final int MAX_TIME = 300;
+
+    public static final int FUNDS_X = scaleToCellSize(4);
+    public static final int FUNDS_Y = WORLD_HEIGHT - scaleToCellSize(5);
+    public static final Color FUNDS_COLOR = new Color(Color.BLACK);
+
+    public static final int SATISFACTION_X = scaleToCellSize(4);
+    public static final int SATISFACTION_Y = WORLD_HEIGHT - scaleToCellSize(9);
+    public static final Color SATISFACTION_COLOR = new Color(Color.BLACK);
+
+    public static final Color COUNT_COLOR = new Color(Color.BLACK);
+    public static final int COUNT_SIZE = 2;
+
+    public static final int LECTUREHALL_WIDTH = 6;
+    public static final int LECTUREHALL_HEIGHT = 10;
+
+    public static final int ACCOMMODATION_WIDTH = 4;
+    public static final int ACCOMMODATION_HEIGHT = 6;
+
+    public static final int BAR_WIDTH = 3;
+    public static final int BAR_HEIGHT = 4;
+
+    public static final int NATURE_WIDTH = 4;
+    public static final int NATURE_HEIGHT = 5;
+
+    public static final int FOODZONE_WIDTH = 2;
+    public static final int FOODZONE_HEIGHT = 2;
+}
